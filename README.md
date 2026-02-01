@@ -1,0 +1,2 @@
+単語のEmbedding matrixにおける値と周囲にあるトークンを近いものから100個表示するプログラム
+Embedding matrixはall-MiniLM-L6-v2のembedding matrixを使用する

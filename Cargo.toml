@@ -1,0 +1,10 @@
+[package]
+name = "wordvec"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+candle-core = "0.8.2"
+tokenizers = "0.21.0"
+hf-hub = "0.4.1"
+anyhow = "1.0"
